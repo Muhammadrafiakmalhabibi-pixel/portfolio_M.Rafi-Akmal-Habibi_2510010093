@@ -1,0 +1,15 @@
+:root {
+  --bs-primary: #1f3a68;
+  --bs-primary-rgb: 31, 58, 104;
+  --bs-link-color-rgb: 31, 58, 104;
+}
+.btn-primary {
+  --bs-btn-bg: #1f3a68;
+  --bs-btn-border-color: #1f3a68;
+  --bs-btn-hover-bg: #162a4c;
+  --bs-btn-hover-border-color: #162a4c;
+  --bs-btn-active-bg: #162a4c;
+}
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #1f3a68;
+}

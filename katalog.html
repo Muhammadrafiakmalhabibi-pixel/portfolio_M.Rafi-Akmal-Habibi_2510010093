@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Katalog Rumah Kain Galuh Banyu, usaha kain sasirangan fiktif."
+    />
+    <title>Katalog | Rumah Kain Galuh Banyu</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Bagian header -->
+    <header>
+      <a class="merek" href="index.html">Rumah Kain Galuh Banyu</a>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Utama">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="katalog.html" aria-current="page">Katalog</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+    <!-- Bagian main -->
+    <main>
+      <h1>Katalog kain</h1>
+      <section>
+        <h2>Pilih bahan</h2>
+        <div class="filter">
+          <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" data-filter="katun" aria-pressed="false">Katun</button>
+          <button type="button" data-filter="sutra" aria-pressed="false">Sutra</button>
+        </div>
+        <div class="grid">
+          <figure class="kain" data-jenis="katun">
+            <img
+              src="assets/img/gigi-haruan.webp"
+              alt="Kain motif Gigi Haruan dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Gigi Haruan, katun Rp135.000</figcaption>
+          </figure>
+          <figure class="kain" data-jenis="sutra">
+            <img
+              src="assets/img/kulat-karikit.webp"
+              alt="Kain motif Kulat Karikit dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Kulat Karikit, sutra Rp275.000</figcaption>
+          </figure>
+          <figure class="kain" data-jenis="katun">
+            <img
+              src="assets/img/hiris-pudak.webp"
+              alt="Kain motif Hiris Pudak dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Hiris Pudak, katun Rp135.000</figcaption>
+          </figure>
+          <figure class="kain" data-jenis="sutra">
+            <img
+              src="assets/img/naga-balimbur.webp"
+              alt="Kain motif Naga Balimbur dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Naga Balimbur, sutra Rp275.000</figcaption>
+          </figure>
+          <figure class="kain" data-jenis="katun">
+            <img
+              src="assets/img/bayam-raja.webp"
+              alt="Kain motif Bayam Raja dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Bayam Raja, katun Rp135.000</figcaption>
+          </figure>
+          <figure class="kain" data-jenis="sutra">
+            <img
+              src="assets/img/kangkung-kaombakan.webp"
+              alt="Kain motif Kangkung Kaombakan dengan garis gelombang jelujur"
+              width="800"
+              height="600"
+            />
+            <figcaption>Kangkung Kaombakan, sutra Rp275.000</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section>
+        <h2>Daftar harga dan cara pesan</h2>
+        <div class="gulir">
+          <table>
+            <caption>
+              Harga per lembar 2 meter
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Bahan</th>
+                <th scope="col">Harga</th>
+                <th scope="col">Lama pengerjaan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Katun</th>
+                <td>Rp135.000</td>
+                <td>5 hari</td>
+              </tr>
+              <tr>
+                <th scope="row">Sutra</th>
+                <td>Rp275.000</td>
+                <td>7 hari</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Pilih motif, kirim formulir di halaman Kontak, lalu tunggu konfirmasi.</p>
+      </section>
+    </main>
+    <!-- Bagian footer -->
+    <footer>
+      <p>Rumah Kain Galuh Banyu (usaha fiktif). <a href="admin/index.html">Admin</a></p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
